@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prisma — Cinematic Digital Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@300;500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#1b1c1c",
+                        "primary-container": "#e8e3cf",
+                        "tertiary-fixed": "#e5e3cf",
+                        "tertiary-container": "#e5e3cf",
+                        "secondary": "#c8c6c5",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-surface": "#e2e2e2",
+                        "inverse-on-surface": "#303030",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-dim": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed": "#e8e3cf",
+                        "on-primary-fixed": "#1d1c10",
+                        "surface-container-highest": "#353535",
+                        "tertiary": "#ffffff",
+                        "surface-bright": "#393939",
+                        "on-tertiary-container": "#656555",
+                        "on-tertiary-fixed-variant": "#474839",
+                        "on-surface-variant": "#cac6bb",
+                        "on-secondary-fixed-variant": "#474746",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "outline-variant": "#49473f",
+                        "surface-tint": "#cbc7b3",
+                        "secondary-fixed": "#e5e2e1",
+                        "tertiary-fixed-dim": "#c8c7b4",
+                        "on-tertiary-fixed": "#1b1c10",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "primary": "#ffffff",
+                        "surface-container": "#1f1f1f",
+                        "on-primary": "#333123",
+                        "on-error": "#690005",
+                        "on-secondary": "#303030",
+                        "inverse-primary": "#615f4f",
+                        "on-tertiary": "#303124",
+                        "on-primary-fixed-variant": "#494738",
+                        "surface-container-low": "#1b1b1b",
+                        "primary-fixed-dim": "#cbc7b3",
+                        "surface": "#131313",
+                        "background": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary-container": "#474746",
+                        "outline": "#949187",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#353535",
+                        "on-background": "#e2e2e2",
+                        "on-primary-container": "#676555"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit-4": "32px",
+                        "container-margin": "5vw",
+                        "gutter": "24px",
+                        "unit-8": "64px",
+                        "unit-16": "128px",
+                        "unit-2": "16px",
+                        "base": "4px",
+                        "unit-1": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-lg": ["Space Grotesk"],
+                        "display": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "160%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "headline-lg": ["64px", {"lineHeight": "120%", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "display": ["120px", {"lineHeight": "110%", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "130%", "letterSpacing": "0em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            -webkit-font-smoothing: antialiased;
+        }
+        .cinematic-mask {
+            mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-lg text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Navigation Shell -->
+<header class="fixed top-unit-2 left-1/2 -translate-x-1/2 rounded-full px-unit-4 py-unit-1 w-auto min-w-[60%] bg-surface/80 dark:bg-surface/80 backdrop-blur-lg border border-outline-variant/20 shadow-xl flex items-center justify-between z-50">
+<div class="font-display text-headline-md font-bold tracking-tight text-primary">Prisma</div>
+<nav class="hidden md:flex items-center gap-unit-4">
+<a class="text-primary font-bold border-b-2 border-surface-tint pb-1 transition-colors" href="#">Our story</a>
+<a class="text-on-surface-variant font-body-sm hover:text-primary transition-colors hover:scale-105 duration-300" href="#">Collective</a>
+<a class="text-on-surface-variant font-body-sm hover:text-primary transition-colors hover:scale-105 duration-300" href="#">Workshops</a>
+<a class="text-on-surface-variant font-body-sm hover:text-primary transition-colors hover:scale-105 duration-300" href="#">Programs</a>
+<a class="text-on-surface-variant font-body-sm hover:text-primary transition-colors hover:scale-105 duration-300" href="#">Inquiries</a>
+</nav>
+<button class="bg-primary-container text-on-primary-container px-unit-4 py-unit-1 rounded-full font-label-caps hover:scale-105 transition-transform duration-300">Contact</button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex flex-col justify-end overflow-hidden pb-unit-16 px-container-margin">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover cinematic-mask opacity-60" data-alt="A cinematic, surreal 3D environment featuring a lone person working on a laptop atop a small floating mossy island. The island is suspended high above a dense, infinite sea of soft golden clouds during a warm sunset. Several other distant rocky islands float in the hazy orange sky, creating a sense of ethereal isolation and high-tech tranquility. The visual style is hyper-realistic with a moody, dark-mode color palette dominated by deep shadows and amber highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6Sz89NKR2IhebVRF9H_wWMEPRq8KsMnn4Qnjlo7bputHEFFQ229XL3p_CLCQ-Fdopsz51EvEsVIe2ijzNiBbZX1Tzek9u-36IlCrwvGXaaGmvULgOwJNYg7YGizGOnJtRHw-mGW8o1pT7A8KSwYN5wVnI4fV-j8iJ849HqreLlvOuW65y4BMkc47d9nxwGgE44ypWygiM0SlkyLi_s6waZFKTiQH7MdHOfjHdmLZZPtFBS8_IqiV7XTzg7uwEsRLHxXmR0uj6puI"/>
+</div>
+<div class="relative z-10 max-w-4xl">
+<h1 class="font-display text-display text-primary-container mb-unit-4 leading-[0.9]">Prisma<span class="text-surface-tint">*</span></h1>
+<p class="font-headline-md text-headline-md text-on-surface-variant max-w-2xl mb-unit-8">
+                    A collective of artists, strategists, and technologists shaping cinematic digital identities.
+                </p>
+<div class="flex gap-gutter">
+<button class="bg-primary-container text-on-primary-container px-unit-8 py-unit-2 rounded-full font-label-caps text-lg hover:scale-105 transition-transform">
+                        Join the lab
+                    </button>
+<button class="border border-outline-variant/50 text-primary px-unit-8 py-unit-2 rounded-full font-label-caps text-lg hover:bg-surface-container transition-colors">
+                        Explore work
+                    </button>
+</div>
+</div>
+</section>
+<!-- About Section (Museum Spacing) -->
+<section class="py-unit-16 px-container-margin bg-surface">
+<div class="editorial-grid">
+<div class="col-span-12 md:col-span-8 md:col-start-3">
+<span class="font-label-caps text-surface-tint mb-unit-2 block uppercase tracking-widest">Philosophy</span>
+<h2 class="font-display text-headline-lg text-primary mb-unit-4">We believe digital experiences should feel like high-end editorial spreads.</h2>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                        Prisma operates at the intersection of technical precision and artistic intuition. We don't build websites; we design digital stages where your story is the protagonist. Our approach is defined by "Editorial Minimalism"—a philosophy that treats every screen like a high-fashion spread or a museum gallery.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Selected Work Grid -->
+<section class="py-unit-16 px-container-margin">
+<div class="flex justify-between items-end mb-unit-8">
+<h2 class="font-display text-headline-lg text-primary">Selected Work</h2>
+<div class="font-label-caps text-on-surface-variant">2023 — 2024</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-unit-8">
+<!-- Project 1 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden bg-surface-container rounded-none mb-unit-4">
+<img class="w-full aspect-[4/5] object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A minimalist architectural shot of a brutalist concrete building against a stark black sky. High-contrast lighting creates sharp geometric shadows across the textured gray surfaces. The mood is authoritative and quiet, following an editorial minimalist aesthetic. Warm amber light glows from a single narrow window, providing a focal point in the monochromatic composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpCr5_hAc1w9ILwTHYOdWNIwVF_YVDX7KeNrEKsOOO0_TABVValcSyU2X8s_rhfksKKmmRJPd2DdKaWkKJ8jATONPjm9FOpSF9FM2Fe9ktb_4xbOlcWWG0AtMPirsh5fGaG9LnKNdugam7qwei90BBZJfd6hBYjW2riI7NMccKAnWhNqIeAtcGCU76WF5FYrPGxtZHCgD8hPkAt7s3--fNd5E5OcXdos6fd3zEsbfR5GgC7TL0wasd83-h7hnLhjZ50ws1RDWDjU0"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-display text-headline-md text-primary">Aetheric Motion</h3>
+<p class="font-body-sm text-on-surface-variant">Visual Identity, 3D Direction</p>
+</div>
+<span class="font-label-caps bg-surface-container px-unit-2 py-1 rounded text-primary-container">2024</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group cursor-pointer md:mt-unit-8">
+<div class="overflow-hidden bg-surface-container rounded-none mb-unit-4">
+<img class="w-full aspect-[4/5] object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Abstract 3D rendering of fluid obsidian waves shimmering under a cold blue light source. The textures are incredibly detailed, showing micro-reflections and sharp highlights on the dark metallic surface. The composition is off-center, creating a dynamic sense of motion and technical sophistication characteristic of high-end digital studios." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOVx52K3fL-q7UkCsE0qqQUZCuTHS-O0FBusCdP9a1rPhz7sRUBvjAnRbrns7yiel15z3DtpD5LOtPHFk7-7zMzMOVoRCx90kv4rvkExg8Og0GO26Qm7n8yg5AzP8yQTsLFjIAs4tKnp9ErsJdIvLH1Dfz02YmVUeRGyNpa4ZoqXuyxOhSv7-5U3alAS1FJmR6XiNlYA--C3NBU16Ym5AO-YpMSdizdXrf4WLcle_yj0aOwM4WBbGt0cloRDYI4j3ykhWD3cWLM7M"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-display text-headline-md text-primary">Nocturne Labs</h3>
+<p class="font-body-sm text-on-surface-variant">Digital Strategy, Platform Design</p>
+</div>
+<span class="font-label-caps bg-surface-container px-unit-2 py-1 rounded text-primary-container">2023</span>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group cursor-pointer md:-mt-unit-8">
+<div class="overflow-hidden bg-surface-container rounded-none mb-unit-4">
+<img class="w-full aspect-[4/5] object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist digital art piece featuring a glowing white sphere floating in a pitch-black void. Fine threads of golden light swirl around the sphere like a celestial nebula. The lighting is soft and high-key on the subject, contrasted against deep, infinite shadows. This imagery represents cinematic noir and premium digital craft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT_SOTXiWnccJZisB3nMhahgDf0hdC343ktP_ALM32YdTqW_iF6CUvKM8ZhdUIu-F0AgT66m7RVVadYubrW1NJyFOxi5obOzUHIGLkiD7JakXDe1LvU_zGwkqdkSgVBac5oS2SYrgR1IijNqIZNwSrlNNkB-We9-N62cZ0TFb9LPpbuCV09S6W-wVNfwbZCahXYqpO5zB0xy8MV7oDNvewBBW5wiOFubSpWTqsa0xITMAJ0CtbBUSluT2XFZkbAotLpral-3Hc0lw"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-display text-headline-md text-primary">Primal Pulse</h3>
+<p class="font-body-sm text-on-surface-variant">Technical Art, Interactive</p>
+</div>
+<span class="font-label-caps bg-surface-container px-unit-2 py-1 rounded text-primary-container">2024</span>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden bg-surface-container rounded-none mb-unit-4">
+<img class="w-full aspect-[4/5] object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-fashion editorial portrait of a model partially obscured by a veil of digital distortion. The color palette is restricted to ivory, slate, and charcoal. The lighting is cinematic, mimicking a film set with hard key light and soft fill. The image feels exclusive, authoritative, and deeply modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrqNd_Ei8RjWGAsUKS527MT5hPRhsvMV_Nl-4KJ1w1S8LwumMIG2oKGjQBV1ufAKodeLaAUu5JZKp600x8rCyg44BH7cG1TRL50zMudjgob8LixQdMomw8UWZRAtn7XgfPN4DBtU-KAO2B1Lp_m6heEw4Wp3RdS09U-lHS-RCuxg_p5UWZ4uzVhRsBGw1aUNhgd2ppBVVEDX_jrgDITtfRu9v4lIYQkNmqF4LewygYktkAfNzjNjfTc6BTiwuy1V2Cou9AoFW_JpM"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-display text-headline-md text-primary">Vanguard</h3>
+<p class="font-body-sm text-on-surface-variant">Brand Identity, Campaign</p>
+</div>
+<span class="font-label-caps bg-surface-container px-unit-2 py-1 rounded text-primary-container">2023</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (List Pattern) -->
+<section class="py-unit-16 px-container-margin border-y border-outline-variant/10">
+<h2 class="font-label-caps text-surface-tint mb-unit-8 uppercase">Our Infrastructure</h2>
+<div class="space-y-0">
+<div class="group flex flex-col md:flex-row justify-between py-unit-4 border-b border-outline-variant/20 hover:bg-surface-container transition-colors px-4 -mx-4 cursor-default">
+<div class="font-display text-headline-md text-primary">Creative Direction</div>
+<div class="max-w-md font-body-sm text-on-surface-variant">Defining the visual soul of your project through rigorous research and cinematic moodboarding.</div>
+</div>
+<div class="group flex flex-col md:flex-row justify-between py-unit-4 border-b border-outline-variant/20 hover:bg-surface-container transition-colors px-4 -mx-4 cursor-default">
+<div class="font-display text-headline-md text-primary">Digital Strategy</div>
+<div class="max-w-md font-body-sm text-on-surface-variant">Mapping the journey between intent and interaction with a focus on high-conversion editorial layouts.</div>
+</div>
+<div class="group flex flex-col md:flex-row justify-between py-unit-4 border-b border-outline-variant/20 hover:bg-surface-container transition-colors px-4 -mx-4 cursor-default">
+<div class="font-display text-headline-md text-primary">Technical Art</div>
+<div class="max-w-md font-body-sm text-on-surface-variant">Pushing the boundaries of 3D, WebGL, and generative systems to create immersive digital realities.</div>
+</div>
+<div class="group flex flex-col md:flex-row justify-between py-unit-4 border-b border-outline-variant/20 hover:bg-surface-container transition-colors px-4 -mx-4 cursor-default">
+<div class="font-display text-headline-md text-primary">Brand Identity</div>
+<div class="max-w-md font-body-sm text-on-surface-variant">Developing authoritative brand systems that command attention through silence and precision.</div>
+</div>
+</div>
+</section>
+<!-- Contact CTA Section -->
+<section class="py-unit-16 px-container-margin text-center">
+<div class="max-w-4xl mx-auto py-unit-16">
+<h2 class="font-display text-display text-primary mb-unit-8 leading-none">Ready to shape the future?</h2>
+<button class="bg-primary-container text-on-primary-container px-12 py-6 rounded-full font-label-caps text-xl hover:scale-105 transition-all shadow-[0_0_40px_rgba(232,227,207,0.2)]">
+                    Start a project
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width py-unit-8 mt-unit-16 border-t border-surface-container-highest bg-background dark:bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-container-margin w-full">
+<div class="font-headline-md text-headline-md font-medium text-primary mb-unit-4 md:mb-0">Prisma</div>
+<div class="flex flex-col items-center md:items-end gap-unit-2">
+<div class="flex gap-unit-4 mb-unit-2">
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface transition-opacity hover:opacity-80" href="#">Instagram</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface transition-opacity hover:opacity-80" href="#">LinkedIn</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface transition-opacity hover:opacity-80" href="#">Vimeo</a>
+<a class="font-body-sm text-on-surface-variant hover:text-on-surface transition-opacity hover:opacity-80" href="#">Terms</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Prisma Creative Studio. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
